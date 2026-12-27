@@ -1,3 +1,10 @@
+"""
+This file is used to check the data in table .
+This file prints the database rows in the tuple form
+in terminal, instead we can diresctly use the .db file to 
+look the table (by vs code extention). 
+"""
+
 import sqlite3
 
 connection = sqlite3.connect("students.db")

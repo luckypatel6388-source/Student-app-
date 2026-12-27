@@ -3,10 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Results tab</title>
+    <title>Result tab</title>
 </head>
 <body>
     <h1>Results are out !</h1>
-    <h2>Check your marks here </h2>
-    
+    <form id="result-form">
+        <label for="roll-no">Roll number</label>
+        <input id="roll-no" name="roll_no" required> //here roll_no is the input in the main.py 
+        <button type="submit">Get result</button>
+    </form>
+
+    <p id="status"></p>
+
+    <script src="app.js"></script>
 </html>
