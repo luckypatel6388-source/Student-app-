@@ -1,6 +1,6 @@
 """This is made to add value to the table """
 
-from database import add_student, initialize_database
+from database_scripts.database import add_student, initialize_database
 
 initialize_database()
 
